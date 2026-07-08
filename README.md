@@ -4,16 +4,15 @@ Esta guía está pensada para usuarios que empiezan a utilizar Cherax y quieren 
 
 ## 📌 Significado de los iconos
 
-* ✅ = Vídeo grabado y disponible.
-* ❌ = Vídeo todavía no grabado.
-
+* ✅ []() = Vídeo grabado y disponible.
+* ❌ = Vídeo todavía no grabado. 
+ 
 ## 🎥 Vídeos de la guía
 
 * ❌ Cómo ponerse nivel
 * ❌ como ganar dinero
 * ❌como ponerse coches modeados
   
-
 
 Todos los vídeos de esta guía serán:
 
