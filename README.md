@@ -9,9 +9,9 @@ Esta guía está pensada para usuarios que empiezan a utilizar Cherax y quieren 
  
 ## 🎥 Vídeos de la guía
 
-* ❌ Cómo ponerse nivel
-* ❌ como ganar dinero
-* ❌como ponerse coches modeados
+* 1❌ Cómo ponerse nivel
+* 2❌ como ganar dinero
+* 3❌como ponerse coches modeados
   
 
 Todos los vídeos de esta guía serán:
